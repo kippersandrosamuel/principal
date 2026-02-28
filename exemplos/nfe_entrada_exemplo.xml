@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
+  <NFe>
+    <infNFe Id="NFe43123456789012345678901234567890123456789012" versao="4.00">
+      <ide>
+        <cUF>43</cUF>
+        <mod>55</mod>
+        <serie>1</serie>
+        <nNF>12345</nNF>
+        <dhEmi>2026-02-10T10:00:00-03:00</dhEmi>
+        <dhSaiEnt>2026-02-10T12:00:00-03:00</dhSaiEnt>
+        <tpNF>0</tpNF>
+      </ide>
+      <emit>
+        <CNPJ>12345678000199</CNPJ>
+        <xNome>FORNECEDOR EXEMPLO S/A</xNome>
+        <enderEmit>
+          <UF>RS</UF>
+        </enderEmit>
+        <IE>1234567890</IE>
+      </emit>
+      <det nItem="1">
+        <prod>
+          <cProd>PROD001</cProd>
+          <xProd>Produto A</xProd>
+          <NCM>84713012</NCM>
+          <CFOP>1102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>2.000</qCom>
+          <vProd>1000.00</vProd>
+        </prod>
+        <imposto>
+          <ICMS>
+            <ICMS00>
+              <orig>0</orig>
+              <CST>00</CST>
+              <modBC>3</modBC>
+              <vBC>1000.00</vBC>
+              <pICMS>18.00</pICMS>
+              <vICMS>180.00</vICMS>
+            </ICMS00>
+          </ICMS>
+        </imposto>
+      </det>
+      <total>
+        <ICMSTot>
+          <vNF>1000.00</vNF>
+        </ICMSTot>
+      </total>
+    </infNFe>
+  </NFe>
+</nfeProc>

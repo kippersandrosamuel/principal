@@ -1,0 +1,37 @@
+{
+  "company": {
+    "name": "EMPRESA EXEMPLO LTDA",
+    "cnpj": "00000000000100",
+    "ie": "1234567890",
+    "uf": "RS",
+    "address": "RUA EXEMPLO",
+    "number": "100",
+    "district": "CENTRO",
+    "city_code": "4314902",
+    "city": "PORTO ALEGRE",
+    "cep": "90000000",
+    "phone": "5130000000"
+  },
+  "global_rules": {
+    "cfop_cst_map": [
+      {
+        "from_cfop": "1102",
+        "from_cst": "000",
+        "to_cfop": "1102",
+        "to_cst": "000"
+      },
+      {
+        "from_cfop": "1403",
+        "from_cst": "060",
+        "to_cfop": "1403",
+        "to_cst": "060"
+      }
+    ]
+  },
+  "company_product_map": {
+    "empresa_rs_1": {
+      "PROD001": "SKU-INT-0001",
+      "PROD002": "SKU-INT-0002"
+    }
+  }
+}
